@@ -1,0 +1,15 @@
+Keyboard controls:
+
+P – pause
+
+R – restart
+
+S – simulate hand (for testing without camera)
+
++/- – fruit speed
+
+Up/Down – spawn interval
+
+[ ] – hand sensitivity
+
+ESC – quit

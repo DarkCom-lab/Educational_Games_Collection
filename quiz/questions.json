@@ -1,0 +1,12 @@
+{
+    "1": {
+        "question": "What is the capital of France?",
+        "correct": "Paris",
+        "incorrect": ["London", "Berlin", "Madrid"]
+    },
+    "2": {
+        "question": "Which planet is known as the Red Planet?",
+        "correct": "Mars",
+        "incorrect": ["Venus", "Jupiter", "Saturn"]
+    }
+}
